@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+
+# Generated CAD files stay local by default.
+output/
+
+# Local editor and OS files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
