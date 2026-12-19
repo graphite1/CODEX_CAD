@@ -28,7 +28,7 @@ python3 layer_checks.py /tmp/kc-f
 | envelope.py ・ check_kc.py | 組立STEPの再読込、ソリッド数、閉じたメッシュ、歯のかみ合い、代表姿勢での干渉 |
 | check_keeper.py ・ check_joints.py ・ check_kc_assembly.py | 爪、ピン、ばね受け、分割部の抜け止め、組付け時の通り道 |
 | check_kc_fit.py ・ check_kc_keys.py | 案内溝、幅違いの仮端末、側面キーの逃げ |
-| check_mount_mk6r.py ・ check_fasteners.py ・ check_rims.py | ねじ、工具、座面、残る肉厚、歯車とカバーの隙間 |
+| check_mount_mk6r.py ・ check_fasteners.py ・ check_rims.py | ねじ、工具、下穴の通り、座面の肉厚、歯車とカバーの隙間 |
 | layer_checks.py | 印刷向きの STL の各層の島と張り出し。ブリッジを含む幾何検査 |
 | alignment.py ・ index_print.py | 任意の位置合わせ治具2個、歯車の向き違い、着脱と造形の検査 |
 | check_closure.py | 左右の治具と戻しばねの逃げ、主ばねを下カバーに載せて閉じる経路 |
@@ -60,4 +60,4 @@ python3 support_report.py /tmp/kc-f /tmp/KC-S603-E
 
 `Upgrade.csv` に流用可能な単品のハッシュを、`Support.csv` に単品別と4枚合計の材料量を出力します。両腕とカバーはFの組み合わせで使用します。Tools の位置合わせ治具は組み立て後に取り外します。前面の固定ねじは90°皿 M3×16 に変更しています。
 
-[配布データ](../../models/KC-S603-F/) の全データ版には解析入力、検証結果、図面、説明書、動画と3Dビューアーも含まれます。解析の再現方法は全データ版内の `Analysis/README.txt` に記載しています。`ArmTest.csv` が揃えば `python3 force_margin.py /tmp/kc-f` で、質量・摩擦・ばねのへたりを変えたときの解除力と押し上げ力の試算を更新できます。形状を変更した場合は解析も更新してください。
+[配布データ](https://github.com/graphite1/CODEX_CAD/tree/main/models/KC-S603-F) の全データ版には解析入力、検証結果、図面、説明書、動画と3Dビューアーも含まれます。解析の再現方法は全データ版内の `Analysis/README.txt` に記載しています。`ArmTest.csv` が揃えば `python3 force_margin.py /tmp/kc-f` で、質量・摩擦・ばねのへたりを変えたときの解除力と押し上げ力の試算を更新できます。形状を変更した場合は解析も更新してください。

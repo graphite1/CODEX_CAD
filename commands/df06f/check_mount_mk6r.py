@@ -61,3 +61,25 @@ assert all(
     body < 1e-5 and seat > 0.97 and thread > 2.80 and margin > 0.05
     for x, z, d, body, seat, thread, margin in rows
 )
+
+# A plain overlap-volume estimate of the thread length can hide a plug at
+# the far end of a pilot. Check an independent central cylinder in both
+# thickness variants, past the end of even the smallest reference head.
+pilots = []
+for variant in ("Frame", "Frame-13"):
+    frame = (
+        q["Frame"] if variant == "Frame" else cq.importers.importStep(str(p / "STEP" / "Frame-13.step")).val()
+    )
+    for x, z in bolts:
+        limit = -9.17
+        gauge = cyl(x, z, 1.265, -14.0, limit)
+        obstruction = vol(frame, gauge)
+        assert obstruction < 1.0e-5, (variant, x, z, obstruction)
+        pilots.append(
+            [variant, x, z, 2.53, limit, round(limit - (-25.72 + 3.48 - 3 + 16), 3), round(obstruction, 8)]
+        )
+with (p / "Pilot.csv").open("w") as f:
+    w = csv.writer(f)
+    w.writerow(["part", "x_mm", "z_mm", "gauge_d_mm", "end_y_mm", "beyond_longest_tip_mm", "obstruction_mm3"])
+    w.writerows(pilots)
+print("pilot cores", len(pilots), "clear")

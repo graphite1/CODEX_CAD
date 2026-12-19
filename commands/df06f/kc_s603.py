@@ -63,7 +63,10 @@ def frame(gap, crush=PRELOAD, travel=0.0, passage=PASS):
         return s.Solids()[0].fillet(0.65, edges)
 
     rails = [
-        runner(32.5, 36.62, -1.2, 25.5, True),
+        # The lower runner slightly overlaps the drilled front slab. Carry
+        # the pilot into the root of this runner, keeping >1.5 mm of PETG
+        # between the end of the pilot and the handset contact face.
+        minus(runner(32.5, 36.62, -1.2, 25.5, True), base.pilot(34.5, 7, -10, -9.00)),
         runner(32.5, 36.62, 57.4, 111.8, True),
         runner(29.35, 33.6, -1.2, 107.8, False),
     ]
