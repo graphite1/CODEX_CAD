@@ -23,6 +23,7 @@ STAGES = [
     ("check_fasteners",),
     ("alignment",),
     ("check_closure",),
+    ("check_access",),
 ]
 
 
