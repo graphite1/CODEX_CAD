@@ -6,6 +6,11 @@ FreeCADを開いたまま、CodexからMCP経由でモデルを対話的に編�
 現在の検証対象はFreeCAD 1.1.3／Windowsです。FreeCAD本体へアドオンを
 インストールせず、Pythonコンソールでローカルブリッジを起動します。
 
+## CAD制作物
+
+- [KC-S603 腰袋ホルダー 改訂E](models/KC-S603-E/) に、PETG用の3MF・STL、図面、組立ガイド、動作動画、検証結果をまとめています。
+- [DuraForce 用ホルダーの試作一覧](models/) から旧版の設計と変更点を確認できます。
+
 ## できること
 
 - FreeCADとの接続確認
