@@ -1,0 +1,8 @@
+scope,E_component,F_components,E_filament_cm3,E_support_cm3,F_filament_cm3,F_support_cm3
+single_no_brim,Frame,Frame,84.2094,4.1812,78.91188,0.0
+single_no_brim,Cowl,Cowl,39.804,3.69,36.46631,0.0
+single_no_brim,Left,Left,16.6489,3.6745,12.36141,0.0
+single_no_brim,Right,Right,16.6841,3.7078,12.36257,0.0
+single_no_brim,Lift,Lift+Yoke+Follower,17.2539,5.5878,10.63396,0.0
+single_no_brim,Hatch,Hatch,12.2132,0.0,23.55073,0.0
+four_plates_with_brims,14,16,221.8529,20.3638,209.936,0.0

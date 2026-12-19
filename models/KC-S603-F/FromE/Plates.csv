@@ -1,0 +1,4 @@
+plate,stl,index,x_min_mm,y_min_mm,x_size_mm,y_size_mm,height_mm
+02-Flat,Hatch,1,61.94,28.4132,79.84,67.25,13.73
+02-Flat,Left,2,61.94,110.4132,40.12,81.1736,35.5594
+02-Flat,Right,3,117.94,110.4132,40.12,81.1736,35.5594

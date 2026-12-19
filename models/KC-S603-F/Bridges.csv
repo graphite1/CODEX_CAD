@@ -1,0 +1,4 @@
+part,opening,layer_top_mm,previous_centreline_gap_mm,span_axis,paths,max_off_axis_deg
+Lift,slot_top,3.68,4.1473,Y,15,0.0
+Lift,slot_bottom,3.68,4.1585,Y,15,0.0
+Release,gate,4.25,11.95,X,20,0.0036

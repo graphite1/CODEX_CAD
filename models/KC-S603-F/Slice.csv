@@ -1,0 +1,37 @@
+name,filament,nozzle_mm,layer_height_mm,first_layer_mm,perimeters,infill,pattern,support_auto,style,xy_gap,contact_distance_mm,layers,filament_cm3,support_cm3,time_estimate,support_moves,bridge_cm3,brim_mm
+Clip3,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,186,8.35909,0,1h 5m 1s,0,0.01175,0
+Clip45,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,186,8.84079,0,1h 11m 8s,0,0.01599,0
+Cowl,PETG,0.4,0.12,0.2,4,30%,gyroid,1,snug,0.65,0.2,216,36.46631,0,7h 26m 59s,0,1.28363,0
+Fit-Key,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,22,4.02036,0,36m 12s,0,0.207491,0
+Follower,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,96,1.08985,0,15m 12s,0,0,0
+Frame-13,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,948,79.7107,0,12h 58m 51s,0,0.580576,0
+Frame,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,948,78.91188,0,12h 52m 41s,0,0.579157,0
+Hatch,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,91,23.55073,0,3h 52m 30s,0,1.758122,0
+Keeper-160,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,42,3.59239,0,29m 25s,0,0,0
+Keeper-161,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,42,3.7183,0,30m 9s,0,0,0
+Keeper-163,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,42,3.95579,0,31m 36s,0,0,0
+Keeper-164,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,42,4.07868,0,32m 20s,0,0,0
+Keeper,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,42,3.84721,0,30m 55s,0,0,0
+Left-Soft,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,237,10.52316,0,1h 42m 23s,0,0.053306,0
+Left,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,237,12.36141,0,2h 0m 21s,0,0.05289,0
+Lift,PETG,0.4,0.12,0.2,4,30%,gyroid,1,snug,0.65,0.2,203,8.35632,0,1h 38m 44s,0,0.304704,0
+Power,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,45,6.78144,0,42m 6s,0,0,0
+Release,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,63,3.52332,0,32m 30s,0,0.120591,0
+Reset,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,59,0.82942,0,8m 49s,0,0,0
+Right-Soft,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,237,10.52098,0,1h 42m 38s,0,0.053392,0
+Right,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,237,12.36257,0,2h 0m 33s,0,0.052964,0
+Rotor,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,63,3.37087,0,35m 30s,0,0.031961,0
+Soft,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,45,6.37741,0,39m 29s,0,0,0
+TestBack,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,56,6.67797,0,1h 9m 4s,0,0.617796,0
+TestHead,PETG,0.4,0.12,0.2,4,30%,gyroid,1,snug,0.65,0.2,216,24.81668,0,4h 52m 7s,0,0.365519,0
+TestKey,PETG,0.4,0.12,0.2,4,30%,gyroid,1,snug,0.65,0.2,55,2.42312,0,28m 14s,0,0.092732,0
+TestPost,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,85,0.74666,0,11m 14s,0,0.034241,0
+TestRunner,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,62,1.10753,0,13m 16s,0,0.008423,0
+TestTrack,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,216,3.61131,0,43m 18s,0,0.024801,0
+Yoke,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,68,1.18779,0,17m 49s,0,0,0
+Trial-13,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,86,57.97903,0,8h 2m 49s,0,5.612552,0
+Trial-14,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,93,60.95783,0,8h 23m 37s,0,5.587615,0
+TestLower,PETG,0.4,0.12,0.2,4,30%,gyroid,1,snug,0.65,0.2,30,0.77831,0,12m 7s,0,0,0
+TestStop,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,63,1.28985,0,14m 16s,0,0,0
+TestTruss,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,184,3.69099,0,59m 1s,0,0.0109,0
+TestUpper,PETG,0.4,0.12,0.2,4,30%,gyroid,1,snug,0.65,0.2,55,0.8687,0,15m 19s,0,0.014714,0

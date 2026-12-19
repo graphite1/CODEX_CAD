@@ -1,0 +1,13 @@
+mode,name,filament,nozzle_mm,layer_height_mm,first_layer_mm,perimeters,infill,pattern,support_auto,style,xy_gap,contact_distance_mm,layers,filament_cm3,support_cm3,time_estimate,support_moves,bridge_cm3,brim_mm
+auto,01-Solid,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,96,23.92049,0,3h 35m 53s,0,0.063907,0
+off,01-Solid,PETG,0.4,0.15,0.2,4,100%,rectilinear,0,snug,0.65,0.2,96,23.92049,0,3h 35m 53s,0,0.063907,0
+auto,02-Flat,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,237,61.3668,0,9h 45m 42s,0,2.003781,5
+off,02-Flat,PETG,0.4,0.15,0.2,4,30%,gyroid,0,snug,0.65,0.2,237,61.3668,0,9h 45m 42s,0,2.003781,5
+auto,03-Drive,PETG,0.4,0.12,0.2,4,30%,gyroid,1,snug,0.65,0.2,216,45.52488,0,9h 13m 35s,0,1.587437,5
+off,03-Drive,PETG,0.4,0.12,0.2,4,30%,gyroid,0,snug,0.65,0.2,216,45.52488,0,9h 13m 35s,0,1.587437,5
+auto,04-Frame,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,948,79.12375,0,12h 53m 50s,0,0.576974,5
+off,04-Frame,PETG,0.4,0.15,0.2,4,30%,gyroid,0,snug,0.65,0.2,948,79.12375,0,12h 53m 50s,0,0.576974,5
+checks,Bridge,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,184,5.16877,0,1h 14m 59s,0,0.0109,5
+checks,Inserts,PETG,0.4,0.15,0.2,4,100%,rectilinear,1,snug,0.65,0.2,96,2.27758,0,33m 17s,0,0,0
+checks,Sockets,PETG,0.4,0.12,0.2,4,30%,gyroid,1,snug,0.65,0.2,55,1.811,0,28m 49s,0,0.014714,5
+from_E,02-Flat,PETG,0.4,0.15,0.2,4,30%,gyroid,1,snug,0.65,0.2,237,49.13043,0,8h 4m 45s,0,1.865058,5
