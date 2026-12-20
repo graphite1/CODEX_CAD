@@ -37,6 +37,20 @@ python3 test_viewer.py "$work/ECC2" "$work/screens" /usr/bin/chromium
 - `parts` と `check` は4.4～4.7 mmの4径と試験片の断面、ナット座、ねじ先の余裕、圧入工具の通りを検査します。AはFrameの10か所、BはCowl右の1か所です。
 - `assembly` は収納・開放・厚縁用の3姿勢を作ります。`motion` は標準4.6で工具とねじの進入、動作途中の標本姿勢、閉じ合わせを調べます。`phone` と `cam.py` は仮端末とボタン、爪の軌跡を扱います。誤差を含む実際の把持力や寿命は対象外です。
 
+## 白い本体とねじの色を比較する
+
+`assembly` の出力から、白いPETGと黒ねじの組み合わせを左、銀色のねじを使った場合を右に描きます。Open Image Denoise が利用できる Blender 4.3 を使います。六角穴、丸い頭部と縁の面取りは描画専用です。
+
+```sh
+blender -b --python-exit-code 1 -P white_fasteners.py -- "$work/ECC2/Assembly" "$work/White.png"
+```
+
+配布画像は Python 3.11 の仮想環境で `bpy==4.3.0` と `numpy==1.26.4` を使って生成しました。こちらの環境では次のコマンドで描画できます。
+
+```sh
+python white_fasteners.py -- "$work/ECC2/Assembly" "$work/White.png"
+```
+
 ## スライスして調べる
 
 [ELEGOO Slicer 1.5.3.5](https://github.com/elegooofficial/ElegooSlicer/releases/tag/v1.5.3.5) のLinux版を使用しました。下の `slicer` は実行ファイル、`profiles` はその配布物の中で machine・filament・process を含む Elegoo フォルダーです。GUIの自動整列は使いません。ヘッドレスで描画する場合、今回のプレビューはVTK 9.5.2のEGL版をCADの仮想環境と分けて生成しました。VTKのバージョンを変更する場合も、CAD用の依存関係を保ってください。
