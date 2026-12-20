@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>KC-S603 G　印刷データを選ぶ</title>
+<style>
+*{box-sizing:border-box}html{font:16px/1.72 system-ui,'Yu Gothic',sans-serif;color:#152f3c;background:#edf2f2}
+body{margin:0;--ink:#143543;--accent:#006c65;--tint:#e5f5ef;--warn:#964618}
+header{padding:14px max(calc((100% - 960px)/2),5%);display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:white}
+header b,small,.code{font-weight:680;letter-spacing:.07em;font-variant-numeric:tabular-nums}
+header small{color:#b9e4d6;font-size:.8rem}
+main{width:min(960px,92%);margin:28px auto 48px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3.1vw,32px);line-height:1.4}h2{font-size:1.17rem;line-height:1.55}p{margin:7px 0 9px}
+.hero{display:flex;gap:22px;align-items:center;margin:0 0 21px;justify-content:space-between}
+.hero p,.note{color:#48606b;font-size:.92rem}
+.grid{display:grid;grid-template-columns: 1fr 1fr;gap:20px}
+section{background:#fff;padding:23px 25px;border-radius:14px;box-shadow:0 2px 8px #0e32400e}
+.mini{font-size:.78rem;letter-spacing:.12em;font-weight:720;color:var(--accent);margin:0 0 6px}
+.fields{display:flex;gap:14px;align-items:stretch;margin:14px 0 10px}
+button,select{border:0;border-radius:8px;font:inherit;font-weight:650;padding:10px 14px;cursor:pointer;color:var(--ink);background:#eef3f5}
+button{border:1px solid #abc1c4}button:disabled{cursor:default;color:#58737b;background:#edf1f2;border-color:#edf1f2}
+button:not(:disabled):hover{filter:brightness(.94)}
+button.primary:enabled{background:var(--accent);color:white;border-color:var(--accent)}
+label{display:block;font-weight:640;font-size:.94rem;flex:1}
+select{display:block;border:1px solid #b0c5cc;margin-top:6px;width:100%;padding:9px 6px;font-size:1rem;background:white}
+.size{flex:1;text-align:left;padding:12px 14px;background:white;line-height:1.55;color:#294955;min-width:0}
+.size span{font-weight:500;display:block;font-size:.84rem}.size b{font-size:1.32rem}
+.size[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:var(--tint);box-shadow:inset 0 0 0 1px var(--accent)}
+button:focus-visible,select:focus-visible{outline:3px solid #db7a1e;outline-offset:3px}
+.wide{margin:13px 0 3px;width:100%}
+.notes{font-size:.86rem;color:#435c66;line-height:1.68}
+.warn{padding:11px 14px;color:var(--warn);background:#fff4e9;border-radius:7px;font-size:.88rem}
+.label{color:var(--accent);font-weight:700}
+.row{margin-top:16px;border-top:1px solid #cfdee0;padding:12px 0 2px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.row strong{color:var(--accent)}
+#result{padding:12px 14px;border-radius:8px;margin:14px 0 0;font-size:.93rem;color:#234650;background:#edf3f4}
+#result.full{background:var(--tint)}
+#confirm{display:flex;align-items:flex-start;gap:8px;line-height:1.58}
+input{width:20px;height:20px;accent-color:var(--accent);flex-shrink:0}
+footer{margin-top:18px;display:flex;align-items:start;justify-content:space-between;gap:19px;font-size:.86rem;color:#445c68}
+footer p{max-width:670px}
+#ack{color:var(--accent);font-weight:600;margin-top:15px;text-align:center}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:14px}.hero,footer{display:block}section{padding:19px 18px}main{margin-top:19px}.hero button{width:100%}header small{font-size:11px}header b{font-size:14px}.fields{gap:10px}.size{padding:9px 11px}.size span{font-size:13px}}
+</style>
+<header><b>KC-S603　/　G</b><small>DuraForce EX　·　PETG</small></header>
+<main>
+  <div class="hero"><div><h1>手元のナットに合う4枚を選ぶ</h1><p>本体の止まり穴と、爪の軸の貫通穴は、別々に試します。</p></div><button id="guide">組立ガイドを保存</button></div>
+  <noscript>このページを保存し、JavaScript が使えるブラウザーで開いてください。手動で選ぶ場合は印刷セットの README を参照してください。</noscript>
+  <div class="grid">
+    <section>
+      <div class="mini">01　/　試験片</div>
+      <h2>ナットの金属部の全長を測る</h2>
+      <p>フランジなしの貫通型M3並目・熱圧入式で、ローレットを含む最大外径が <b>4.8 mm以下</b>のものが対象です。</p>
+      <div class="fields" role="group" aria-label="ナットの長さ">
+        <button class="size" id="S" aria-pressed="false"><b>S</b><span>3.0～4.0 mm</span></button>
+        <button class="size" id="L" aria-pressed="false"><b>L</b><span>4.0超～6.0 mm</span></button>
+      </div>
+      <p class="notes" id="depth">寸法が不明なら、試験片を4種類まとめて保存できます。測定後に使う2枚だけを印刷します。</p>
+      <p class="warn">メーカーの下穴径・深さの指定を優先します。寸法が範囲外のナットや、種類の違うナットの混用は避けてください。</p>
+      <div class="row"><strong id="strips">SA・SB・LA・LB</strong><span class="notes" id="trialtime"></span></div>
+      <button id="trial" class="wide primary">試験片のZIPを保存</button>
+      <p class="notes">実寸シート Bench とねじ確認治具 Depth を含みます。ナットは試験用に2個以上、本番用に11個必要です。時間と重さは試験片2枚分です。</p>
+    </section>
+    <section>
+      <div class="mini">02　/　本番用</div>
+      <h2>合格した穴の刻印を選ぶ</h2>
+      <p class="notes">Aは正面8か所と背面2か所、Bは上カバー右側1か所です。数値は穴の設計径です。</p>
+      <div class="fields">
+        <label>A　/　本体<select id="A" disabled></select></label>
+        <label>B　/　爪の軸<select id="B" disabled></select></label>
+      </div>
+      <label>端末の最も厚い部分<select id="phone"><option value="14">14 mmまで（標準）</option><option value="13">13 mm以下を実測済み</option></select></label>
+      <label style="display:flex;align-items:start;gap:8px;margin-top:12px"><input type="checkbox" id="upgrade">改訂Fから交換する5点だけを印刷</label>
+      <div id="result" aria-live="polite">ナットの長さを選んでください。</div>
+      <p><label id="confirm"><input type="checkbox" id="ok" disabled>外径と推奨寸法を確認し、AとBの両方で熱圧入とねじ込みを試しました。</label></p>
+      <button id="set" class="wide primary" disabled>選んだ4枚をZIPで保存</button>
+      <p class="notes">全長162 mm・両端80 mm・押さえ部76 mm想定。腰袋の縁3 mm用です。縁4～5 mm用の交換クリップも同梱します。</p>
+    </section>
+  </div>
+  <div id="ack" role="status"></div>
+  <footer><p>このページだけで動きます。印刷前にファイルを展開してください。3MFは造形姿勢と配置を収録しています。温度、冷却、速度はプリンターと材料に合わせます。強度や耐久性は実機未確認です。</p><button id="clear">選び直す</button></footer>
+</main>
+<script>
+'use strict';
+const payload=/*GEOMETRY*/{};
+const times=/*SCHEDULE*/{};
+const $=id=>document.getElementById(id);
+const profiles=['01-Solid','02-Flat','03-Drive','04-Frame'];
+const chars=new TextEncoder();
+const bytes=k=>{if(!(k in payload))throw new Error('同梱ファイルがありません '+k);return Uint8Array.from(atob(payload[k]),c=>c.charCodeAt(0))};
+const crcTable=Uint32Array.from({length:256},(_,x)=>{for(let j=0;j<8;j++)x=(x>>>1)^((x&1)?0xedb88320:0);return x});
+function crc(data){let x=0xffffffff;for(const c of data)x=(x>>>8)^crcTable[(x^c)&255];return (x^0xffffffff)>>>0}
+function words(...items){
+ const out=[];
+ for(const a of items){const n=Array.isArray(a)?a[0]:a;out.push(n&255,(n>>>8)&255);if(Array.isArray(a))out.push((n>>>16)&255,(n>>>24)&255)}
+ return Uint8Array.from(out)
+}
+function makeZip(files){
+ const data=[],index=[];let pos=0,sz=0;
+ for(const [name,src] of Object.entries(files)){
+  const path=chars.encode(name),b=typeof src==='string'?bytes(src):src,n=b.byteLength;
+  const meta=[20,0x800,0,0,0x21,[crc(b)],[n],[n],path.length,0];
+  const h=words([0x04034b50],...meta),r=words([0x02014b50],20,...meta,0,0,0,[0],[pos]);
+  data.push(h,path,b);index.push(r,path);pos+=h.length+path.length+n;sz+=r.length+path.length
+ }
+ const count=Object.keys(files).length;
+ return new Blob([...data,...index,words([0x06054b50],0,0,count,count,[sz],[pos],0)],{type:'application/zip'})
+}
+function save(name,blob){
+ const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),45000);
+ $('ack').textContent=name+' の保存を開始しました。'
+}
+function time(keys){
+ if(!keys.length||!keys.every(k=>k in times))return '';
+ let s=0,g=0;for(const k of keys){s+=times[k][0];g+=times[k][1]}
+ const m=Math.round(s/60);return '約'+(Math.floor(m/60)?Math.floor(m/60)+'時間':'')+(m%60?m%60+'分':'')+'　'+g.toFixed(1)+' g'
+}
+let group='';
+for(const p of ['A','B']){
+ const el=$(p);el.add(new Option('未選択',''));for(const v of [36,38,40,42])el.add(new Option((v/10).toFixed(1)+' mm',v));
+ el.onchange=()=>{$('ok').checked=false;update()}
+}
+function selection(){
+ const a=$('A').value,b=$('B').value,t=$('phone').value;
+ const from=$('upgrade').checked,base=from?'Plates/FromF/':'Plates/';
+ const plates=group&&a&&b?[base+group+'/01-Solid.3mf',base+'02-Flat.3mf',base+group+'/'+group+b+'/03-Drive.3mf','Plates/'+(t==='13'?'Thin/':'')+group+'/'+group+a+'/04-Frame.3mf']:[];
+ return {plates,a,b,t,from,tag:(from?'FromF-':'')+group+'-A'+a+'-B'+b+'-T'+t}
+}
+const strips=()=>group?[group+'A',group+'B']:['SA','SB','LA','LB'];
+function update(){
+ const p=selection(),ready=!!p.plates.length;
+ for(const a of ['A','B'])$(a).disabled=!group;
+ for(const a of ['S','L'])$(a).setAttribute('aria-pressed',String(group===a));
+ $('strips').textContent=strips().join('・');
+ $('trialtime').textContent=group?time(strips().map(k=>'Strips/'+k+'.3mf')):'';
+ $('depth').textContent=group?'A の深さ '+(group==='S'?'4.68':'6.68')+' mm、B は厚さ '+(group==='S'?'5.04':'6.71')+' mm の貫通穴です。':'寸法が不明なら、試験片を4種類まとめて保存できます。測定後に使う2枚だけを印刷します。';
+ $('ok').disabled=!ready;$('set').disabled=!ready||!$('ok').checked;
+ $('result').classList.toggle('full',ready);$('ack').textContent='';
+ $('result').textContent=ready?p.tag+'　'+time(p.plates):group?'AとBの刻印を選んでください。':'ナットの長さを選んでください。'
+}
+function reset(v){
+ group=v;$('A').value='';$('B').value='';$('ok').checked=false;
+ if(!v){$('phone').value='14';$('upgrade').checked=false}update()
+}
+for(const k of ['S','L'])$(k).onclick=()=>{if(group!==k)reset(k)};
+$('clear').onclick=()=>reset('');$('ok').onchange=$('phone').onchange=$('upgrade').onchange=update;
+$('guide').onclick=()=>save('KC-S603-G-Guide.pdf',new Blob([bytes('Guide.pdf')],{type:'application/pdf'}));
+function ini(names){return Object.fromEntries(names.map(p=>['Settings/'+p+'.ini','Settings/'+p+'.ini']))}
+$('trial').onclick=()=>{
+ const files={'README.txt':'Check.md','Bench.pdf':'Bench.pdf','Depth.3mf':'Tools/Depth.3mf',...ini(profiles.slice(1))};
+ for(const id of strips())files[id+'.3mf']='Strips/'+id+'.3mf';
+ save('KC-S603-G-Check'+(group?'-'+group:'')+'.zip',makeZip(files))
+};
+$('set').onclick=()=>{
+ const p=selection();if(!p.plates.length||!$('ok').checked)return;
+ const files={'Guide.pdf':'Guide.pdf','Tools/Index.3mf':'Tools/Index.3mf','Tools/Depth.3mf':'Tools/Depth.3mf','Options/Clip45.3mf':'Options/Clip45/02-Flat.3mf',...ini(profiles)};
+ for(const name of ['Inserts','Sockets'])files['Checks/'+name+'.3mf']='Checks/'+name+'.3mf';
+ files['TestPhone/Trial-'+p.t+'.stl']='TestPhone/Trial-'+p.t+'.stl';
+ const rows=['KC-S603 G　'+p.tag,'','M3 熱圧入式 11個　ナット長 '+(group==='S'?'3.0～4.0':'4.0超～6.0')+' mm','本体 A '+(p.a/10).toFixed(1)+' mm　上カバー B '+(p.b/10).toFixed(1)+' mm　端末厚 '+p.t+' mmまで','標準 162 mm・幅 80 mm・押さえ位置 76 mm。先に Guide.pdf を読みます。','',p.from?'改訂Fを組み直します。Keeper×2、Hatch、Cowl、Frame の5点を交換し、ほかの11点は無傷のものを流用します。':'新規に全16点を印刷します。','印刷するのは Plates の4枚です。元セットとの対応は以下の通りです。'];
+ p.plates.forEach((path,i)=>{files['Plates/'+profiles[i]+'.3mf']=path;rows.push(profiles[i]+'   '+path)});
+ rows.push('','スライス例　'+time(p.plates),'外周4本、PETG、0.4 mmノズル、サポートなし。INIには温度や機種設定は含まれません。','Toolsの歯合わせ治具とChecksの摺動試験片は任意。縁が4～5 mmならClip45を02の条件で別に印刷しClip3と交換。','ねじは90°皿 M3×16 を8本、ボタン M3×8 を2本、ボタン M3×30 を1本。','実物の強度と保持力は未確認です。作業時の落下防止具には使えません。');
+ files['README.txt']=chars.encode('\ufeff'+rows.join('\r\n')+'\r\n');
+ save('KC-S603-G-'+p.tag+'.zip',makeZip(files));
+};
+reset('');
+</script></html>

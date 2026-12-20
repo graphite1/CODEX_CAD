@@ -1,0 +1,7 @@
+part,angle_degrees,orientation_on_bed,longest_sampled_gap_mm,layer_z_mm
+Hatch,0,CCW90,22.837,0.95
+Hatch,10,CCW90,1.578,0.95
+Hatch,25,CCW90,0.738,1.25
+Hatch,71,CCW90,1.135,1.25
+Hatch,80,CCW90,1.577,0.95
+Hatch,90,CCW90,2.877,0.95
