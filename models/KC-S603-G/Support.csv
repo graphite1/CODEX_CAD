@@ -1,0 +1,57 @@
+path,mode,preset,layer_mm,brim_mm,layers,total_cm3,support_cm3,duration,support_moves,bridge_cm3,grams_1p27
+Strips/LA.3mf,auto,04-Frame,0.15,5,81,4.92982,0,53m 53s,0,0.178072,6.261
+Strips/LB.3mf,auto,03-Drive,0.12,5,101,4.44301,0,1h 3m 53s,0,0.130532,5.643
+Strips/SA.3mf,auto,04-Frame,0.15,5,81,3.90333,0,42m 55s,0,0.022272,4.957
+Strips/SB.3mf,auto,03-Drive,0.12,5,101,3.56615,0,50m 56s,0,0.012701,4.529
+Plates/02-Flat.3mf,auto,02-Flat,0.15,5,237,61.43647,0,9h 50m 40s,0,1.990015,78.024
+Plates/FromF/02-Flat.3mf,auto,02-Flat,0.15,5,91,23.91824,0,3h 59m 51s,0,1.753625,30.376
+Plates/FromF/L/01-Solid.3mf,auto,01-Solid,0.15,0,42,7.90102,0,1h 3m 39s,0,0,10.034
+Plates/FromF/L/L36/03-Drive.3mf,auto,03-Drive,0.12,5,216,36.8278,0,7h 31m 30s,0,1.295382,46.771
+Plates/FromF/L/L38/03-Drive.3mf,auto,03-Drive,0.12,5,216,36.81833,0,7h 31m 17s,0,1.289015,46.759
+Plates/FromF/L/L40/03-Drive.3mf,auto,03-Drive,0.12,5,216,36.83871,0,7h 32m 19s,0,1.303929,46.785
+Plates/FromF/L/L42/03-Drive.3mf,auto,03-Drive,0.12,5,216,36.83479,0,7h 32m 56s,0,1.302344,46.78
+Plates/FromF/S/01-Solid.3mf,auto,01-Solid,0.15,0,42,7.7599,0,1h 2m 39s,0,0,9.855
+Plates/FromF/S/S36/03-Drive.3mf,auto,03-Drive,0.12,5,216,36.73424,0,7h 30m 34s,0,1.296397,46.652
+Plates/FromF/S/S38/03-Drive.3mf,auto,03-Drive,0.12,5,216,36.72971,0,7h 30m 25s,0,1.29643,46.647
+Plates/FromF/S/S40/03-Drive.3mf,auto,03-Drive,0.12,5,216,36.72564,0,7h 30m 43s,0,1.296453,46.642
+Plates/FromF/S/S42/03-Drive.3mf,auto,03-Drive,0.12,5,216,36.72241,0,7h 30m 28s,0,1.296267,46.637
+Plates/L/01-Solid.3mf,auto,01-Solid,0.15,0,96,24.12796,0,3h 36m 51s,0,0.063904,30.643
+Plates/L/L36/03-Drive.3mf,auto,03-Drive,0.12,5,216,45.56604,0,9h 16m 25s,0,1.600119,57.869
+Plates/L/L36/04-Frame.3mf,auto,04-Frame,0.15,5,948,90.9943,0,15h 7m 59s,0,0.750161,115.563
+Plates/L/L38/03-Drive.3mf,auto,03-Drive,0.12,5,216,45.55682,0,9h 15m 50s,0,1.594208,57.857
+Plates/L/L38/04-Frame.3mf,auto,04-Frame,0.15,5,948,90.9325,0,15h 6m 17s,0,0.752438,115.484
+Plates/L/L40/03-Drive.3mf,auto,03-Drive,0.12,5,216,45.5764,0,9h 16m 56s,0,1.608376,57.882
+Plates/L/L40/04-Frame.3mf,auto,04-Frame,0.15,5,948,90.84471,0,15h 11m 21s,0,0.755487,115.373
+Plates/L/L42/03-Drive.3mf,auto,03-Drive,0.12,5,216,45.57381,0,9h 17m 10s,0,1.607513,57.879
+Plates/L/L42/04-Frame.3mf,auto,04-Frame,0.15,5,948,90.77156,0,15h 10m 14s,0,0.75597,115.28
+Plates/S/01-Solid.3mf,auto,01-Solid,0.15,0,96,23.98589,0,3h 36m 19s,0,0.063907,30.462
+Plates/S/S36/03-Drive.3mf,auto,03-Drive,0.12,5,216,45.47508,0,9h 15m 18s,0,1.602697,57.753
+Plates/S/S36/04-Frame.3mf,auto,04-Frame,0.15,5,948,82.60011,0,13h 29m 51s,0,0.631864,104.902
+Plates/S/S38/03-Drive.3mf,auto,03-Drive,0.12,5,216,45.46995,0,9h 15m 30s,0,1.602702,57.747
+Plates/S/S38/04-Frame.3mf,auto,04-Frame,0.15,5,948,82.55084,0,13h 27m 29s,0,0.631965,104.84
+Plates/S/S40/03-Drive.3mf,auto,03-Drive,0.12,5,216,45.4659,0,9h 15m 12s,0,1.602726,57.742
+Plates/S/S40/04-Frame.3mf,auto,04-Frame,0.15,5,948,82.48691,0,13h 32m 52s,0,0.632121,104.758
+Plates/S/S42/03-Drive.3mf,auto,03-Drive,0.12,5,216,45.46199,0,9h 15m 27s,0,1.602536,57.737
+Plates/S/S42/04-Frame.3mf,auto,04-Frame,0.15,5,948,82.43012,0,13h 28m 36s,0,0.632326,104.686
+Plates/Thin/L/L36/04-Frame.3mf,auto,04-Frame,0.15,5,948,91.75463,0,15h 18m 47s,0,0.748824,116.528
+Plates/Thin/L/L38/04-Frame.3mf,auto,04-Frame,0.15,5,948,91.69185,0,15h 21m 43s,0,0.749405,116.449
+Plates/Thin/L/L40/04-Frame.3mf,auto,04-Frame,0.15,5,948,91.60526,0,15h 15m 3s,0,0.752432,116.339
+Plates/Thin/L/L42/04-Frame.3mf,auto,04-Frame,0.15,5,948,91.53414,0,15h 20m 46s,0,0.754696,116.248
+Plates/Thin/S/S36/04-Frame.3mf,auto,04-Frame,0.15,5,948,83.3847,0,13h 37m 37s,0,0.632785,105.899
+Plates/Thin/S/S38/04-Frame.3mf,auto,04-Frame,0.15,5,948,83.33646,0,13h 38m 15s,0,0.632886,105.837
+Plates/Thin/S/S40/04-Frame.3mf,auto,04-Frame,0.15,5,948,83.27282,0,13h 38m 25s,0,0.633046,105.756
+Plates/Thin/S/S42/04-Frame.3mf,auto,04-Frame,0.15,5,948,83.21674,0,13h 37m 47s,0,0.633247,105.685
+Options/Arms/02-Flat.3mf,auto,02-Flat,0.15,5,237,21.60462,0,3h 33m 23s,0,0.106405,27.438
+Options/Clip45/02-Flat.3mf,auto,02-Flat,0.15,5,186,9.02271,0,1h 12m 32s,0,0.015992,11.459
+Options/L/160/01-Solid.3mf,auto,01-Solid,0.15,0,42,7.39514,0,1h 0m 44s,0,0,9.392
+Options/L/161/01-Solid.3mf,auto,01-Solid,0.15,0,42,7.63503,0,1h 2m 13s,0,0,9.696
+Options/L/163/01-Solid.3mf,auto,01-Solid,0.15,0,42,8.12261,0,1h 5m 6s,0,0,10.316
+Options/L/164/01-Solid.3mf,auto,01-Solid,0.15,0,42,8.35491,0,1h 6m 33s,0,0,10.611
+Options/S/160/01-Solid.3mf,auto,01-Solid,0.15,0,42,7.23743,0,59m 34s,0,0,9.192
+Options/S/161/01-Solid.3mf,auto,01-Solid,0.15,0,42,7.48985,0,1h 1m 4s,0,0,9.512
+Options/S/163/01-Solid.3mf,auto,01-Solid,0.15,0,42,7.96472,0,1h 3m 58s,0,0,10.115
+Options/S/164/01-Solid.3mf,auto,01-Solid,0.15,0,42,8.20977,0,1h 5m 30s,0,0,10.426
+Checks/Inserts.3mf,auto,01-Solid,0.15,0,96,2.27758,0,33m 17s,0,0,2.893
+Checks/Sockets.3mf,auto,03-Drive,0.12,5,55,1.811,0,28m 49s,0,0.014714,2.3
+Tools/Index.3mf,auto,02-Flat,0.15,5,85,6.28253,0,1h 12m 57s,0,0.264006,7.979
+Tools/Depth.3mf,auto,02-Flat,0.15,5,169,6.55109,0,1h 44m 43s,0,0.138256,8.32
